@@ -275,7 +275,7 @@ Remove them by hand if you no longer need them.
 ## Support
 
 - Product page: [Magento 2 XML Sitemap](https://kishansavaliya.com/magento-2-xml-sitemap.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Issues: [GitHub issues](https://github.com/mage2sk/module-xml-sitemap/issues)
 
