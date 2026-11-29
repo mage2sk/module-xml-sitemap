@@ -67,7 +67,7 @@ class ProfileTargetTest extends TestCase
             return $select;
         });
         $conn->method('fetchAll')->willReturnCallback(
-            static fn($select) => $tables->contains($select) && $tables[$select] === 'sitemap' ? $coreRows : $profileRows
+            static fn($select) => $tables->offsetExists($select) && $tables[$select] === 'sitemap' ? $coreRows : $profileRows
         );
         $conn->method('fetchRow')->willReturn(['profile_id' => 7, 'output_path' => '/']);
         return $conn;

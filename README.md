@@ -45,7 +45,7 @@ Screenshots:
 |---|---|
 | Magento Open Source | 2.4.4 to 2.4.8 |
 | Adobe Commerce | 2.4.4 to 2.4.8 |
-| PHP | 8.1, 8.2, 8.3, 8.4 (`~8.1.0\|\|~8.2.0\|\|~8.3.0\|\|~8.4.0`) |
+| PHP | 8.1, 8.2, 8.3, 8.4, 8.5 (`~8.1.0\|\|~8.2.0\|\|~8.3.0\|\|~8.4.0\|\|~8.5.0`) |
 
 Magento constraints in `composer.json`: `magento/framework ^103.0`, `magento/module-store ^101.1`, `magento/module-backend ^102.0`, `magento/module-ui ^101.2`, `magento/module-catalog ^104.0`, `magento/module-cms ^104.0`, `magento/module-url-rewrite ^102.0`, `magento/module-config ^101.2`, `magento/module-cron ^100.4`, `magento/module-eav ^102.1`, `magento/module-sitemap ^100.4`.
 

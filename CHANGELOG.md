@@ -4,6 +4,15 @@ All notable changes to this extension are documented here. The format
 is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [1.2.10] - 2026-11-29
+
+### Added
+- PHP 8.5 support. Magento 2.4.9 runs on PHP 8.5; the module was linted and its unit tests pass on PHP 8.5 with no deprecation notices.
+
+### Fixed
+- The video sitemap uses `Pdo\Mysql::ATTR_USE_BUFFERED_QUERY` where PHP provides it, instead of the `PDO::MYSQL_ATTR_USE_BUFFERED_QUERY` constant deprecated in PHP 8.5.
+- A unit test uses `SplObjectStorage::offsetExists()` instead of `contains()`, which PHP 8.5 deprecates.
+
 ## [1.2.9] - 2026-10-30
 
 ### Changed

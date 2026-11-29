@@ -130,7 +130,7 @@ class VideoContributor implements ContributorInterface
 
         if ($pdo instanceof \PDO) {
             try {
-                $pdo->setAttribute(\PDO::MYSQL_ATTR_USE_BUFFERED_QUERY, false);
+                $pdo->setAttribute(self::bufferedQueryAttribute(), false);
             } catch (\Throwable) {
             }
         }
@@ -179,7 +179,7 @@ class VideoContributor implements ContributorInterface
         } finally {
             if ($pdo instanceof \PDO) {
                 try {
-                    $pdo->setAttribute(\PDO::MYSQL_ATTR_USE_BUFFERED_QUERY, true);
+                    $pdo->setAttribute(self::bufferedQueryAttribute(), true);
                 } catch (\Throwable) {
                 }
             }
@@ -222,6 +222,13 @@ class VideoContributor implements ContributorInterface
         }
 
         return ['player_loc' => $videoUrl];
+    }
+
+    private static function bufferedQueryAttribute(): int
+    {
+        return \defined('Pdo\Mysql::ATTR_USE_BUFFERED_QUERY')
+            ? \Pdo\Mysql::ATTR_USE_BUFFERED_QUERY
+            : \PDO::MYSQL_ATTR_USE_BUFFERED_QUERY;
     }
 
     private function buildEntry(string $baseUrl, string $path, array $videos): array
